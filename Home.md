@@ -1,1 +1,1 @@
-![オブジェクトストア](https://user-images.githubusercontent.com/22491120/67504964-56659980-f6c5-11e9-98bd-3b760122a900.png)
+![オブジェクトストア](https://user-images.githubusercontent.com/22491120/67505594-8b262080-f6c6-11e9-97f1-5c5b287febd4.png)
