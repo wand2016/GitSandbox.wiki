@@ -1,1 +1,1 @@
-Welcome to the GitSandbox wiki!
+![オブジェクトストア](https://user-images.githubusercontent.com/22491120/67504964-56659980-f6c5-11e9-98bd-3b760122a900.png)
